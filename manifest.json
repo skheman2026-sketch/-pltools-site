@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
  "dataset_id": "pltools-daily-top50",
- "generated_at": "2026-12-03 01:17:45",
- "as_of_date": "2026-12-03",
+ "generated_at": "2026-12-04 01:21:58",
+ "as_of_date": "2026-12-04",
  "source_commit": null,
  "status": "ok",
  "market_count": 50,
  "min_client_schema": 1,
  "files": [
   {
-   "path": "snapshots/2026-12-03.json",
-   "sha256": "c296c8581213c9f78c97af23a395cd8c46d2b487daf14d149294855dbe4eb395",
-   "bytes": 202767
+   "path": "snapshots/2026-12-04.json",
+   "sha256": "b5c1812c95195afcaea0f518ae2c578619c61a0443309fc59f8506641645dee3",
+   "bytes": 202769
   }
  ],
  "disclaimer_version": "v1"
